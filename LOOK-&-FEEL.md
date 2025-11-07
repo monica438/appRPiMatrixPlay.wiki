@@ -13,5 +13,4 @@ Color local: #f8cecc
 Color pilota: #ffffff
 
 # PREVIEW
-
-<img width="758" height="1226" alt="previewDesktop" src="https://github.com/user-attachments/assets/04c6310c-564b-4c20-84f4-2de1fd46c6a1" />
+<img width="261" height="641" alt="previewLED" src="https://github.com/user-attachments/assets/b5eff211-d0ac-40ea-9eab-646892476a58" />
